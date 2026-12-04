@@ -43,8 +43,7 @@ charly start my-desktop
 - `charly.yml` — the `pipewire:` candy entity (description, `require`, `distro`,
   `service`, `plan`) plus its `skill:` entity.
 - `pipewire-wrapper` — the launch script copied into `~/.local/bin`.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
-- `CHANGELOG/` — per-CalVer history.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
